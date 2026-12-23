@@ -4,7 +4,7 @@ Official Windows installer downloads and release notes for Retail Offline POS.
 
 ## Download
 
-No client release has been published yet. When one is available, get the newest installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases/latest).
+Download the current preview installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases).
 
 ## Install or update
 
