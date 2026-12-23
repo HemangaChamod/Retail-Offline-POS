@@ -1,14 +1,13 @@
 # Retail Offline POS
 
-Official Windows installer downloads and release notes for Retail Offline POS.
+Retail Offline POS is a desktop point-of-sale system developed by **Codilent IT Solutions Pvt Ltd** for retail businesses. It brings checkout, inventory, purchasing, customers, cashier shifts, expenses, and reporting together in one application. Business data is stored on the POS computer, so day-to-day operations can continue offline after activation.
 
-## Download
+## Download and activation
 
-Download the current preview installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases).
+Download the Windows installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases). This POS software needs an activation key to get activated after installation. Internet is required to activate the key; afterward, normal POS use works offline. Contact us for requesting activating key, or help getting started.
 
-## Install or update
+**WhatsApp:** [Message Codilent IT Solutions](https://wa.me/94769735440?text=Hi%2C%20I%20am%20interested%20in%20Retail%20Offline%20POS.).
 
-1. Download the versioned `RetailOfflinePOS-x.y.z-Setup.exe` from the release page and run it on the POS computer.
-2. For a first installation, follow Setup and enter the activation key supplied for that computer. Internet is needed for activation; normal POS use works offline afterward.
-3. For an update, close Retail Offline POS and connect the separate backup drive configured in **Settings & Backup**. Run the newer installer over the existing installation. Do not uninstall the old version. Setup verifies a fresh backup before replacing program files and keeps the local business data and activation.
-4. If Setup stops with a warning or the POS does not start, keep the backup and contact your POS provider. Do not delete the application data folder.
+## Updating
+
+Close the POS, connect your configured backup drive, and run the newer installer. You do not need to uninstall the existing version. A normal update keeps your business data and activation.
