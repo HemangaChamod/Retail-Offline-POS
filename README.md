@@ -11,3 +11,15 @@ Download the Windows installer from [Releases](https://github.com/HemangaChamod/
 ## Updating
 
 Close the POS, connect your configured backup drive, and run the newer installer. You do not need to uninstall the existing version. A normal update keeps your business data and activation.
+
+## Suitable for
+
+Retail Offline POS is suited to shops selling standard products, including:
+
+- Grocery shops, mini marts and any general stores
+- Stationery shops and bookshops
+- Gift and toy shops
+- Household goods shops
+- Hardware and electrical supplies shops
+
+Contact us to check whether the POS fits your shop’s specific needs.
