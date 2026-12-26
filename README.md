@@ -4,7 +4,9 @@ Retail Offline POS is a desktop point-of-sale system developed by **Codilent IT 
 
 ## Download and activation
 
-Download the Windows installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases). This POS software needs an activation key to get activated after installation. Internet is required to activate the key; afterward, normal POS use works offline. Contact us for requesting activating key, or help getting started.
+Download the Windows installer from [Releases](https://github.com/HemangaChamod/Retail-Offline-POS/releases). This POS software needs an activation key to get activated after installation. Internet is required to activate the key; afterward, normal POS use works offline. 
+
+For a **limited time, free activation keys are available to a limited number of users**. Contact us to check availability, request a key, or get help setting up.
 
 **WhatsApp:** [Message Codilent IT Solutions](https://wa.me/94769735440?text=Hi%2C%20I%20am%20interested%20in%20Retail%20Offline%20POS.).
 
